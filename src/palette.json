@@ -1,0 +1,882 @@
+[
+{
+"id": "01",
+"name": "Hvid",
+"rgb": [
+226,
+231,
+230
+],
+"group": "standard"
+},
+{
+"id": "02",
+"name": "Creme",
+"rgb": [
+236,
+229,
+189
+],
+"group": "standard"
+},
+{
+"id": "03",
+"name": "Gul",
+"rgb": [
+253,
+201,
+0
+],
+"group": "standard"
+},
+{
+"id": "04",
+"name": "Orange",
+"rgb": [
+230,
+58,
+26
+],
+"group": "standard"
+},
+{
+"id": "05",
+"name": "Rød",
+"rgb": [
+211,
+22,
+36
+],
+"group": "standard"
+},
+{
+"id": "06",
+"name": "Pink",
+"rgb": [
+235,
+135,
+150
+],
+"group": "standard"
+},
+{
+"id": "07",
+"name": "Lilla",
+"rgb": [
+89,
+52,
+121
+],
+"group": "standard"
+},
+{
+"id": "08",
+"name": "Blå",
+"rgb": [
+44,
+58,
+138
+],
+"group": "standard"
+},
+{
+"id": "09",
+"name": "Lyseblå",
+"rgb": [
+32,
+98,
+172
+],
+"group": "standard"
+},
+{
+"id": "10",
+"name": "Grøn",
+"rgb": [
+0,
+127,
+66
+],
+"group": "standard"
+},
+{
+"id": "11",
+"name": "Lysegrøn",
+"rgb": [
+52,
+178,
+142
+],
+"group": "standard"
+},
+{
+"id": "12",
+"name": "Brun",
+"rgb": [
+74,
+53,
+46
+],
+"group": "standard"
+},
+{
+"id": "13",
+"name": "Transparent rød",
+"rgb": [
+191,
+13,
+16
+],
+"group": "special"
+},
+{
+"id": "14",
+"name": "Transparent gul",
+"rgb": [
+239,
+185,
+0
+],
+"group": "special"
+},
+{
+"id": "15",
+"name": "Transparent blå",
+"rgb": [
+0,
+107,
+169
+],
+"group": "special"
+},
+{
+"id": "16",
+"name": "Transparent grøn",
+"rgb": [
+0,
+135,
+78
+],
+"group": "special"
+},
+{
+"id": "17",
+"name": "Grå",
+"rgb": [
+144,
+144,
+145
+],
+"group": "standard"
+},
+{
+"id": "18",
+"name": "Sort",
+"rgb": [
+50,
+47,
+48
+],
+"group": "standard"
+},
+{
+"id": "19",
+"name": "Klar",
+"rgb": [
+211,
+213,
+214
+],
+"group": "special"
+},
+{
+"id": "20",
+"name": "Rødbrun",
+"rgb": [
+152,
+48,
+37
+],
+"group": "standard"
+},
+{
+"id": "21",
+"name": "Lysebrun",
+"rgb": [
+194,
+108,
+69
+],
+"group": "standard"
+},
+{
+"id": "22",
+"name": "Mørkerød",
+"rgb": [
+190,
+28,
+53
+],
+"group": "extra"
+},
+{
+"id": "24",
+"name": "Transparent lilla",
+"rgb": [
+115,
+48,
+117
+],
+"group": "special"
+},
+{
+"id": "26",
+"name": "Mat rosa",
+"rgb": [
+235,
+158,
+128
+],
+"group": "standard"
+},
+{
+"id": "27",
+"name": "Beige",
+"rgb": [
+225,
+172,
+130
+],
+"group": "standard"
+},
+{
+"id": "28",
+"name": "Mørkegrøn",
+"rgb": [
+70,
+91,
+71
+],
+"group": "standard"
+},
+{
+"id": "29",
+"name": "Vinrød (claret)",
+"rgb": [
+197,
+32,
+76
+],
+"group": "standard"
+},
+{
+"id": "30",
+"name": "Bordeaux",
+"rgb": [
+102,
+44,
+50
+],
+"group": "standard"
+},
+{
+"id": "31",
+"name": "Turkis",
+"rgb": [
+45,
+162,
+179
+],
+"group": "standard"
+},
+{
+"id": "32",
+"name": "Neon fuchsia",
+"rgb": [
+229,
+11,
+74
+],
+"group": "special"
+},
+{
+"id": "34",
+"name": "Neon gul",
+"rgb": [
+231,
+206,
+0
+],
+"group": "special"
+},
+{
+"id": "35",
+"name": "Neon rød",
+"rgb": [
+228,
+30,
+35
+],
+"group": "special"
+},
+{
+"id": "36",
+"name": "Neon blå",
+"rgb": [
+29,
+85,
+162
+],
+"group": "special"
+},
+{
+"id": "37",
+"name": "Neon grøn",
+"rgb": [
+0,
+158,
+60
+],
+"group": "special"
+},
+{
+"id": "38",
+"name": "Neon orange",
+"rgb": [
+239,
+126,
+13
+],
+"group": "special"
+},
+{
+"id": "43",
+"name": "Pastelgul",
+"rgb": [
+246,
+229,
+87
+],
+"group": "standard"
+},
+{
+"id": "44",
+"name": "Pastelrød",
+"rgb": [
+224,
+107,
+98
+],
+"group": "standard"
+},
+{
+"id": "45",
+"name": "Pastellilla",
+"rgb": [
+137,
+108,
+172
+],
+"group": "standard"
+},
+{
+"id": "46",
+"name": "Pastelblå",
+"rgb": [
+51,
+188,
+227
+],
+"group": "standard"
+},
+{
+"id": "47",
+"name": "Pastelgrøn",
+"rgb": [
+146,
+193,
+118
+],
+"group": "standard"
+},
+{
+"id": "48",
+"name": "Pastelpink",
+"rgb": [
+215,
+127,
+178
+],
+"group": "standard"
+},
+{
+"id": "49",
+"name": "Azur",
+"rgb": [
+32,
+173,
+186
+],
+"group": "extra"
+},
+{
+"id": "55",
+"name": "Selvlysende grøn",
+"rgb": [
+168,
+194,
+182
+],
+"group": "special"
+},
+{
+"id": "56",
+"name": "Selvlysende rød",
+"rgb": [
+233,
+188,
+180
+],
+"group": "special"
+},
+{
+"id": "60",
+"name": "Bamsebrun",
+"rgb": [
+235,
+142,
+47
+],
+"group": "extra"
+},
+{
+"id": "61",
+"name": "Guld",
+"rgb": [
+195,
+139,
+79
+],
+"group": "special"
+},
+{
+"id": "62",
+"name": "Sølv",
+"rgb": [
+136,
+139,
+141
+],
+"group": "special"
+},
+{
+"id": "63",
+"name": "Bronze",
+"rgb": [
+168,
+147,
+96
+],
+"group": "special"
+},
+{
+"id": "64",
+"name": "Perlemor",
+"rgb": [
+207,
+196,
+184
+],
+"group": "special"
+},
+{
+"id": "70",
+"name": "Lysegrå",
+"rgb": [
+166,
+178,
+187
+],
+"group": "extra"
+},
+{
+"id": "71",
+"name": "Mørkegrå",
+"rgb": [
+69,
+72,
+76
+],
+"group": "extra"
+},
+{
+"id": "72",
+"name": "Transparent pink",
+"rgb": [
+231,
+120,
+159
+],
+"group": "special"
+},
+{
+"id": "73",
+"name": "Transparent aqua",
+"rgb": [
+0,
+165,
+216
+],
+"group": "special"
+},
+{
+"id": "74",
+"name": "Transparent lyslilla",
+"rgb": [
+120,
+93,
+164
+],
+"group": "special"
+},
+{
+"id": "75",
+"name": "Lys nougat",
+"rgb": [
+186,
+137,
+99
+],
+"group": "extra"
+},
+{
+"id": "76",
+"name": "Nougat",
+"rgb": [
+135,
+72,
+32
+],
+"group": "extra"
+},
+{
+"id": "77",
+"name": "Skyhvid",
+"rgb": [
+223,
+215,
+205
+],
+"group": "extra"
+},
+{
+"id": "78",
+"name": "Lys fersken",
+"rgb": [
+249,
+200,
+160
+],
+"group": "extra"
+},
+{
+"id": "79",
+"name": "Abrikos",
+"rgb": [
+240,
+131,
+54
+],
+"group": "extra"
+},
+{
+"id": "82",
+"name": "Blomme",
+"rgb": [
+147,
+39,
+86
+],
+"group": "extra"
+},
+{
+"id": "83",
+"name": "Petroleumsblå",
+"rgb": [
+0,
+113,
+158
+],
+"group": "extra"
+},
+{
+"id": "84",
+"name": "Olivengrøn",
+"rgb": [
+121,
+129,
+57
+],
+"group": "extra"
+},
+{
+"id": "95",
+"name": "Pastelrosa",
+"rgb": [
+240,
+189,
+208
+],
+"group": "standard"
+},
+{
+"id": "96",
+"name": "Pastel-syren",
+"rgb": [
+200,
+173,
+209
+],
+"group": "standard"
+},
+{
+"id": "97",
+"name": "Pastel-isblå",
+"rgb": [
+165,
+209,
+238
+],
+"group": "standard"
+},
+{
+"id": "98",
+"name": "Pastelmint",
+"rgb": [
+163,
+209,
+178
+],
+"group": "standard"
+},
+{
+"id": "101",
+"name": "Eukalyptus",
+"rgb": [
+176,
+199,
+163
+],
+"group": "extra"
+},
+{
+"id": "102",
+"name": "Skovgrøn",
+"rgb": [
+61,
+114,
+51
+],
+"group": "extra"
+},
+{
+"id": "103",
+"name": "Lysegul",
+"rgb": [
+226,
+185,
+57
+],
+"group": "extra"
+},
+{
+"id": "104",
+"name": "Lime",
+"rgb": [
+182,
+177,
+1
+],
+"group": "extra"
+},
+{
+"id": "105",
+"name": "Lys abrikos",
+"rgb": [
+222,
+128,
+50
+],
+"group": "extra"
+},
+{
+"id": "106",
+"name": "Lys lavendel",
+"rgb": [
+176,
+171,
+204
+],
+"group": "extra"
+},
+{
+"id": "107",
+"name": "Lavendel",
+"rgb": [
+103,
+124,
+176
+],
+"group": "extra"
+},
+{
+"id": "108",
+"name": "Aubergine",
+"rgb": [
+70,
+40,
+78
+],
+"group": "extra"
+},
+{
+"id": "109",
+"name": "Skygrå",
+"rgb": [
+193,
+179,
+161
+],
+"group": "extra"
+},
+{
+"id": "110",
+"name": "Matcha",
+"rgb": [
+177,
+174,
+106
+],
+"group": "extra"
+},
+{
+"id": "111",
+"name": "Mørk blush",
+"rgb": [
+178,
+117,
+108
+],
+"group": "extra"
+},
+{
+"id": "112",
+"name": "Blush",
+"rgb": [
+213,
+170,
+154
+],
+"group": "extra"
+},
+{
+"id": "113",
+"name": "Aqua",
+"rgb": [
+123,
+193,
+162
+],
+"group": "extra"
+},
+{
+"id": "114",
+"name": "Kirsebærrød",
+"rgb": [
+206,
+43,
+49
+],
+"group": "extra"
+},
+{
+"id": "115",
+"name": "Klar grøn",
+"rgb": [
+143,
+195,
+110
+],
+"group": "extra"
+},
+{
+"id": "116",
+"name": "Midnatsblå",
+"rgb": [
+10,
+41,
+71
+],
+"group": "extra"
+},
+{
+"id": "117",
+"name": "Gråbrun (taupe)",
+"rgb": [
+137,
+131,
+120
+],
+"group": "extra"
+},
+{
+"id": "118",
+"name": "Rødbrun (maroon)",
+"rgb": [
+149,
+14,
+52
+],
+"group": "extra"
+},
+{
+"id": "119",
+"name": "Himmelblå",
+"rgb": [
+4,
+139,
+184
+],
+"group": "extra"
+},
+{
+"id": "120",
+"name": "Støvet blå",
+"rgb": [
+214,
+225,
+227
+],
+"group": "extra"
+},
+{
+"id": "121",
+"name": "Fuchsiapink",
+"rgb": [
+233,
+85,
+131
+],
+"group": "extra"
+},
+{
+"id": "122",
+"name": "Sennep",
+"rgb": [
+211,
+167,
+47
+],
+"group": "extra"
+}
+]
